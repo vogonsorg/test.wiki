@@ -37,7 +37,7 @@ https://gamerant.com/epic-games-store-free-games-list/
 
 
 
-[b]GOG[/b]
+GOG
 
 Bio Menace
 https://www.gog.com/game/bio_menace
@@ -84,27 +84,27 @@ https://www.gog.com/game/worlds_of_ultima_the_savage_empire
 Wolfenstein Enemy Territory
 https://www.gog.com/en/game/wolfenstein_enemy_territory
 
-[b]Green Man Gaming[/b]
+Green Man Gaming
 
-[b]Grey Dog Software[/b]
+Grey Dog Software
 Total Extreme Wrestling 2005 http://www.greydogsoftware.com/tew/
 
-[b]Humble Bundle[/b]
+Humble Bundle
 
-[b]SourceForge[/b]
+SourceForge
 
 Flynn Sprint
 https://sourceforge.net/p/flynnsprint/wiki/Home
 https://www.mobygames.com/game/dos/flynn-sprint
 http://www.nyx.net/~vputz/
 
-[b]Prime Gaming[/b]
+Prime Gaming
 *Requires Amazon Prime
 https://gaming.amazon.com/my-collection
 
 
 
-[b]ScummVM[/b]
+ScummVM
 https://www.scummvm.org/games/
 
 Beneath A Steel Sky
@@ -118,12 +118,12 @@ Hi-Res Adventure #1: Mystery House
 Sfinx
 Sołtys 
 
-[b]Spiderweb Software[/b]
+Spiderweb Software
 
 Exile Series
 http://www.spiderwebsoftware.com/productsOld.html
 
-[b]Steam[/b]
+Steam
 
 Aperture Desk Job
 Chip's Challenge 1
