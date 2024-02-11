@@ -10,7 +10,7 @@ Dragon Age Origins
 http://dragonage-dlc.narod.ru/DA_Downloadable_Content.htm 
 https://gamerant.com/epic-games-store-free-games-list/
 
-| Publisher  | Link 1 | Link 2 | Link 3 | Link 4 |
+| **Publisher**  | **Link 1** | **Link 2** | **Link 3** | **Link 4** |
 | ------------- | ------------- | ------------- | ------------- | -------------
 | 2K GAMES  | [Railroad Tycoon](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)   |
 | Adept Software  | [God of Thunder](http://www.adeptsoftware.com/got/)  |
