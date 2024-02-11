@@ -1,10 +1,9 @@
+| **Information type** | **Description** |
+ — — | — -
+| info one | this is the first part of the description element of the table |
+| info two | this is the second part of the description element of the table |
+| info three | this is the third part of the description element of the table |
 
-
-| **test 1** | **test2** | **test3** 
-| — — | — - | — - |
-| 2k Games| Railroad Tycoon | http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip |
-| info two | this is the second part of the description element of the table | BLAH |
-| info three | this is the third part of the description element of the table | bLAH |
 
 [b]General Websites[/b]
 https://www.gog.com/connect
