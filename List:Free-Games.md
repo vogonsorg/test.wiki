@@ -12,7 +12,7 @@ https://gamerant.com/epic-games-store-free-games-list/
 
 | First Header  | Second Header | Second Header |
 | ------------- | ------------- | ------------- |
-| 2K GAMES  | Railroad Tycoon  | [Content Cell](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)  |
+| 2K GAMES  | [Railroad Tycoon](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)   |
 | Content Cell  | Content Cell  | Content Cell  |
 
 
