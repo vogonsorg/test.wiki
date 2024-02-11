@@ -2,14 +2,23 @@
 General Websites
 
 https://www.gog.com/connect
+
 http://www.indiegamebundles.com/category/free/
+
 https://www.gog.com/partner/free_games
+
 https://freebies.indiegala.com/
+
 EA DLC
+
 https://help.ea.com/en-us/help/faq/dlc-for-classic-games
+
 Dragon Age Origins
+
 http://dragonage-dlc.narod.ru/DA_Downloadable_Content.htm 
+
 https://gamerant.com/epic-games-store-free-games-list/
+
 
 | **Publisher**  | **Link 1** | **Link 2** | **Link 3** | **Link 4** |
 | ------------- | ------------- | ------------- | ------------- | -------------
