@@ -15,16 +15,10 @@ https://gamerant.com/epic-games-store-free-games-list/
 | 2K GAMES  | [Railroad Tycoon](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)   |
 | Adept Software  | [God of Thunder](http://www.adeptsoftware.com/got/)  |
 | | [Advanced Strategic Command](http://asc-hq.org/) |
+| | [Aleph One](https://alephone.lhowon.org/) |
+| Bethesda | [The Elder Scrolls Arena](https://download.cdp.bethesda.net/TESArena_Setup.exe)|
 
 
-
-[b]Advanced Strategic Command[/b]
-http://asc-hq.org/
-
-[b]Aleph One[/b]
-
-Marathon Trilogy
-https://alephone.lhowon.org/
 
 [b]Bethesda[/b]
 
