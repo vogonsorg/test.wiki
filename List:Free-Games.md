@@ -13,20 +13,10 @@ https://gamerant.com/epic-games-store-free-games-list/
 | First Header  | Second Header | Second Header |
 | ------------- | ------------- | ------------- |
 | 2K GAMES  | [Railroad Tycoon](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)   |
-| Content Cell  | Content Cell  | Content Cell  |
+| Adept Software  | [God of Thunder](http://www.adeptsoftware.com/got/)  |
+| | [Advanced Strategic Command](http://asc-hq.org/) |
 
 
-
-
-[b]2k Games[/b]
-
-Raildroad Tycoon
-http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip
-
-[b]Adept Software[/b]
-
-God of Thunder
-http://www.adeptsoftware.com/got/
 
 [b]Advanced Strategic Command[/b]
 http://asc-hq.org/
