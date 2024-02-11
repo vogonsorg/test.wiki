@@ -1,5 +1,6 @@
 
-| General Websites |
+General Websites
+
 https://www.gog.com/connect
 http://www.indiegamebundles.com/category/free/
 https://www.gog.com/partner/free_games
