@@ -10,13 +10,13 @@ Dragon Age Origins
 http://dragonage-dlc.narod.ru/DA_Downloadable_Content.htm 
 https://gamerant.com/epic-games-store-free-games-list/
 
-| Publisher  | Game | Second Header |
+| Publisher  | Link 1 | Link 2 |
 | ------------- | ------------- | ------------- |
 | 2K GAMES  | [Railroad Tycoon](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)   |
 | Adept Software  | [God of Thunder](http://www.adeptsoftware.com/got/)  |
 | | [Advanced Strategic Command](http://asc-hq.org/) |
 | | [Aleph One](https://alephone.lhowon.org/) |
-| Bethesda | [The Elder Scrolls Arena](https://download.cdp.bethesda.net/TESArena_Setup.exe)|
+| Bethesda | [The Elder Scrolls Arena](https://download.cdp.bethesda.net/TESArena_Setup.exe)| [The Elder Scrolls Arena](http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/Arena106Setup.zip)|
 
 
 
@@ -25,8 +25,6 @@ https://gamerant.com/epic-games-store-free-games-list/
 The Elder Scrolls Arena
 
 https://elderscrolls.bethesda.net/en/arena
-https://download.cdp.bethesda.net/TESArena_Setup.exe 
-Old: http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/Arena106Setup.zip
 Old: http://static.bethsoft.com/downloads/games/Arena106.exe
 
 The Elder Scrolls Daggerfall
