@@ -10,30 +10,16 @@ Dragon Age Origins
 http://dragonage-dlc.narod.ru/DA_Downloadable_Content.htm 
 https://gamerant.com/epic-games-store-free-games-list/
 
-| Publisher  | Link 1 | Link 2 |
+| Publisher  | Link 1 | Link 2 | Link 3 | Link 4 |
 | ------------- | ------------- | ------------- |
 | 2K GAMES  | [Railroad Tycoon](http://downloads.2kgames.com/railroads/Railroad_Tycoon.zip)   |
 | Adept Software  | [God of Thunder](http://www.adeptsoftware.com/got/)  |
 | | [Advanced Strategic Command](http://asc-hq.org/) |
 | | [Aleph One](https://alephone.lhowon.org/) |
-| Bethesda | [The Elder Scrolls Arena](https://download.cdp.bethesda.net/TESArena_Setup.exe)| [The Elder Scrolls Arena](http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/Arena106Setup.zip)|
+| Bethesda | [The Elder Scrolls Arena](https://download.cdp.bethesda.net/TESArena_Setup.exe)| [The Elder Scrolls Arena](http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/Arena106Setup.zip)| [The Elder Scrolls Arena](http://static.bethsoft.com/downloads/games/Arena106.exe)|
+| Bethesda | [The Elder Scrolls Daggerfall](https://download.cdp.bethesda.net/TESDaggerfall_Setup.exe)| [The Elder Scrolls Daggerfall](http://static.bethsoft.com/downloads/games/DFInstall.zip)| [The Elder Scrolls Daggerfall](http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/DFInstall.zip)| [The Elder Scrolls Daggerfall](http://static.bethsoft.com/downloads/games/daggerfall_legal_and_installation.pdf)|
 
 
-
-[b]Bethesda[/b]
-
-The Elder Scrolls Arena
-
-https://elderscrolls.bethesda.net/en/arena
-Old: http://static.bethsoft.com/downloads/games/Arena106.exe
-
-The Elder Scrolls Daggerfall
-
-https://elderscrolls.bethesda.net/en/daggerfall
-https://download.cdp.bethesda.net/TESDaggerfall_Setup.exe (Doesn't contain Daggerfall files only the Bethesda Launcher)
-Old: http://static.bethsoft.com/downloads/games/DFInstall.zip
-Old: http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/DFInstall.zip
-Old: http://static.bethsoft.com/downloads/games/daggerfall_legal_and_installation.pdf
 
 [b]Blizzard[/b]
 https://www.blizzard.com/en-us/download?show=classic
