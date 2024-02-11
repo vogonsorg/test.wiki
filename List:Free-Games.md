@@ -18,12 +18,12 @@ https://gamerant.com/epic-games-store-free-games-list/
 | | [Aleph One](https://alephone.lhowon.org/) |
 | Bethesda | [The Elder Scrolls Arena](https://download.cdp.bethesda.net/TESArena_Setup.exe)| [The Elder Scrolls Arena](http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/Arena106Setup.zip)| [The Elder Scrolls Arena](http://static.bethsoft.com/downloads/games/Arena106.exe)|
 | Bethesda | [The Elder Scrolls Daggerfall](https://download.cdp.bethesda.net/TESDaggerfall_Setup.exe)| [The Elder Scrolls Daggerfall](http://static.bethsoft.com/downloads/games/DFInstall.zip)| [The Elder Scrolls Daggerfall](http://cdnstatic.bethsoft.com/akqacms/files/tes/extras/DFInstall.zip)| [The Elder Scrolls Daggerfall](http://static.bethsoft.com/downloads/games/daggerfall_legal_and_installation.pdf)|
-| Blizzard | [Blackthrone(https://blzddist2-a.akamaihd.net/downloads/blackthorne/5e1a0ce1d84e3ee3005dd26181e14a2f/BlackthorneSetup.exe)|
-| Blizzard | [The Lost Vikings(https://blzddist2-a.akamaihd.net/downloads/classics/9f8ba2a406416a70cfe1bc97ec5346ba/The_Lost_Vikings.zip)|
-| Blizzard | [Rock N' Roll Racing(https://blzddist2-a.akamaihd.net/downloads/classics/9f8ba2a406416a70cfe1bc97ec5346ba/Rock_n_Roll_Racing.zip)|
-| Epic | Among Us |
-| Blizzard | [Rocket League(https://www.epicgames.com/store/en-US/product/rocket-league/home)|
-| Github | [C-Dogs(https://cxong.github.io/cdogs-sdl/)|
+| Blizzard | [Blackthrone](https://blzddist2-a.akamaihd.net/downloads/blackthorne/5e1a0ce1d84e3ee3005dd26181e14a2f/BlackthorneSetup.exe)|
+| Blizzard | [The Lost Vikings](https://blzddist2-a.akamaihd.net/downloads/classics/9f8ba2a406416a70cfe1bc97ec5346ba/The_Lost_Vikings.zip)|
+| Blizzard | [Rock N' Roll Racing](https://blzddist2-a.akamaihd.net/downloads/classics/9f8ba2a406416a70cfe1bc97ec5346ba/Rock_n_Roll_Racing.zip)|
+| Epic | [Among Us] |
+| Blizzard | [Rocket League](https://www.epicgames.com/store/en-US/product/rocket-league/home)|
+| Github | [C-Dogs](https://cxong.github.io/cdogs-sdl/)|
 
 
 
